@@ -1,7 +1,7 @@
 <?php
 
 $dbhost = "localhost";
-$dbuser = "root";
+$dbuser = "root"; 
 $dbpass = "";
 $dbname = "Employee-Manager";
 
