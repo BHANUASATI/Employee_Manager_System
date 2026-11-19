@@ -4,7 +4,7 @@
 In this project Employee and Manager can Register or Login ( According to own role ) and make contact ( Share Information ) between each other .
 
 
-
+  
 ## Installation
 
 To run the project Install XAMPP Control Panel and download all required libraries 
